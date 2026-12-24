@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070c10">
+  <meta name="description" content="Ahmed Ibrahim, Computer Science student at Modern Academy and Kindo co-founder. Explore my web and Java projects, experience and certificates.">
+  <title>Ahmed Ibrahim — Computer Science Student</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="scene.js"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4c0 1-1 2-3 2A20 20 0 0 1 2 6c0-2 1-3 2-3Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .9C5.81.9.8 5.97.8 12.21c0 4.99 3.21 9.23 7.66 10.73.56.11.77-.24.77-.54l-.02-2.1c-3.12.68-3.78-1.34-3.78-1.34-.51-1.31-1.25-1.65-1.25-1.65-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.17 1.71 1.17 1 1.74 2.63 1.24 3.27.95.1-.73.39-1.24.72-1.52-2.49-.29-5.11-1.26-5.11-5.59 0-1.24.44-2.25 1.16-3.04-.12-.29-.51-1.44.11-3 0 0 .95-.31 3.08 1.16A10.55 10.55 0 0 1 12 6.37c.95 0 1.9.13 2.8.38 2.14-1.47 3.08-1.16 3.08-1.16.62 1.56.23 2.71.11 3 .72.79 1.16 1.8 1.16 3.04 0 4.34-2.63 5.3-5.13 5.58.4.36.76 1.04.76 2.1l-.01 3.09c0 .3.21.65.77.54a11.3 11.3 0 0 0 7.66-10.73C23.2 5.97 18.19.9 12 .9Z"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip introduction</a>
+  <header>
+    <div class="bar wrap">
+      <a href="#home" class="brand" aria-label="Ahmed Ibrahim, home"><img src="mark.svg" width="52" height="40" alt=""></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="github" href="https://github.com/ahmed-ibrahim222"><svg><use href="#github"/></svg>GitHub<svg class="up"><use href="#arrow"/></svg></a>
+      <button class="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-label="Introduction" tabindex="-1">
+      <div class="stage">
+        <canvas id="film" aria-hidden="true"></canvas>
+        <div class="shade"></div>
+        <div class="wrap story">
+          <div class="copy">
+            <p class="label">Computer Science Student</p>
+            <h1>Ahmed<br>Ibrahim<span>.</span></h1>
+            <p class="lead">I build web and desktop apps while exploring AI and machine learning.</p>
+            <div class="actions">
+              <a class="pill" href="#projects">View projects <svg class="down"><use href="#arrow"/></svg></a>
+              <a class="quiet" href="#contact">Get in touch <svg class="up"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="copy" hidden>
+            <p class="label">Software development</p>
+            <h2>Into the<br>code<span>.</span></h2>
+            <p class="lead">I use Java, C++ and Python to turn ideas into programs, and SQL to connect them to data.</p>
+          </div>
+          <div class="copy" hidden>
+            <p class="label">Learning AI / ML</p>
+            <h2>Into<br>intelligence<span>.</span></h2>
+            <p class="lead">I’m learning how machines find patterns in data and use them to make predictions.</p>
+          </div>
+          <div class="copy" hidden>
+            <p class="label">My portfolio</p>
+            <h2>Back to<br>reality<span>.</span></h2>
+            <p class="lead">Explore my storefront demos, a team-built library system and my role as a co-founder of Kindo.</p>
+            <a class="pill" href="#projects">See my projects <svg class="down"><use href="#arrow"/></svg></a>
+          </div>
+          <div class="controls">
+            <a class="scroll micro" href="#about"><span class="mouse"></span>Scroll to explore</a>
+            <div class="chapters" role="group" aria-label="Choose a chapter">
+              <span class="index">01</span><span class="chapter">The Developer</span>
+              <div class="ticks">
+                <button aria-label="The Developer" aria-current="step"></button>
+                <button aria-label="Into the Code"></button>
+                <button aria-label="Into Intelligence"></button>
+                <button aria-label="Back to Reality"></button>
+              </div>
+              <span class="total">04</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="portfolio wrap">
+      <section id="about" tabindex="-1">
+        <h2 class="label">About</h2>
+        <div>
+          <h3>Hi, I’m Ahmed<span>.</span></h3>
+          <p>I’m a Computer Science student at <strong>Modern Academy</strong>. I’m interested in how software works from end to end, from the interface a person uses to the database behind it.</p>
+          <p>I practice by building web and desktop applications. I’m also learning the fundamentals of AI and machine learning.</p>
+        </div>
+      </section>
+      <section id="skills" tabindex="-1">
+        <h2 class="label">Skills</h2>
+        <dl class="skills">
+          <div><dt>Programming</dt><dd>Java, C++, Python</dd></div>
+          <div><dt>Front end</dt><dd>HTML, CSS, JavaScript</dd></div>
+          <div><dt>Foundations</dt><dd>Object-oriented programming (OOP), data structures</dd></div>
+          <div><dt>Databases</dt><dd>SQL, SQL Server, JDBC</dd></div>
+          <div><dt>Developer tools</dt><dd>Git, GitHub, NetBeans, VS Code</dd></div>
+          <div><dt>Prompt Engineering</dt><dd>I structure prompts with clear goals, context and constraints to use AI for coding, drafting marketing copy and developing creative content.</dd></div>
+          <div><dt>Professional skills</dt><dd>Problem solving, written communication, customer support, teamwork and leadership</dd></div>
+        </dl>
+      </section>
+      <section id="experience" tabindex="-1">
+        <h2 class="label">Experience &amp; leadership</h2>
+        <div class="roles">
+          <article>
+            <h3>Chat Support</h3>
+            <p>I have one year of experience providing written customer support through chat.</p>
+          </article>
+          <article>
+            <h3>HR Team Leader</h3>
+            <p>At Google Developer Group (GDG), Modern Academy, I coordinate HR interviews and team activities.</p>
+          </article>
+        </div>
+      </section>
+      <section id="projects" tabindex="-1" aria-labelledby="projects-title">
+        <h2 class="label" id="projects-title">Featured projects</h2>
+        <article class="project nova" aria-labelledby="nova-title">
+          <div class="project-info">
+            <div class="micro"><span>01 / 04</span> Independent project</div>
+            <h3 id="nova-title">Nova Store</h3>
+            <p>I built an Arabic storefront with a right-to-left layout. It combines product browsing, filters and a cart with a simulated checkout and inventory management.</p>
+            <ul aria-label="Technology stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="actions">
+              <a class="pill" href="https://ahmed-ibrahim222.github.io/nova-store/" aria-label="Live demo for Nova Store">Live demo <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="quiet" href="https://github.com/ahmed-ibrahim222/nova-store" aria-label="View code for Nova Store"><svg aria-hidden="true"><use href="#github"/></svg>View code <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <a class="preview" href="assets/nova.webp" aria-label="Enlarge Nova Store screenshots">
+            <img class="screen" src="assets/nova.webp" loading="lazy" decoding="async" width="1360" height="900" alt="Arabic storefront with product filters and a row of product cards">
+            <img class="portrait" src="assets/nova-mobile.webp" loading="lazy" decoding="async" width="412" height="850" alt="Nova Store on a narrow screen">
+            <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+          </a>
+        </article>
+        <article class="project healthplus" aria-labelledby="healthplus-title">
+          <div class="project-info">
+            <div class="micro"><span>02 / 04</span> Independent project</div>
+            <h3 id="healthplus-title">HealthPlus Pharmacy</h3>
+            <p>I built an educational pharmacy storefront where visitors can browse a product catalog, use the cart and calculator, and try a demo account. No real orders are placed.</p>
+            <ul aria-label="Technology stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="actions">
+              <a class="pill" href="https://ahmed-ibrahim222.github.io/healthplus-pharmacy/" aria-label="Live demo for HealthPlus Pharmacy">Live demo <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="quiet" href="https://github.com/ahmed-ibrahim222/healthplus-pharmacy" aria-label="View code for HealthPlus Pharmacy"><svg aria-hidden="true"><use href="#github"/></svg>View code <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <a class="preview" href="assets/healthplus.webp" aria-label="Enlarge HealthPlus Pharmacy screenshots">
+            <img class="screen" src="assets/healthplus.webp" loading="lazy" decoding="async" width="1360" height="900" alt="Pharmacy catalog with colorful product cards and prices">
+            <img class="portrait" src="assets/healthplus-mobile.webp" loading="lazy" decoding="async" width="545" height="1010" alt="HealthPlus Pharmacy on a narrow screen">
+            <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+          </a>
+        </article>
+        <article class="project library" id="ebook" aria-labelledby="library-title">
+          <div class="project-info">
+            <div class="micro"><span>03 / 04</span> Academic team project</div>
+            <h3 id="library-title">E-Book Management System</h3>
+            <p>Our team built a desktop application for managing books, authors and publishers. I implemented the object-oriented Java code and refined the existing database schema.</p>
+            <ul aria-label="Technology stack"><li>Java Swing</li><li>JDBC</li><li>SQL Server</li></ul>
+            <div class="actions">
+              <a class="pill" href="https://github.com/ahmed-ibrahim222/online-library-java" aria-label="View code for E-Book Management System"><svg aria-hidden="true"><use href="#github"/></svg>View code <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="preview gallery" role="group" aria-roledescription="carousel" aria-label="E-Book application screenshots">
+            <a class="slide" href="assets/library-books.png" aria-label="Enlarge Book Management screenshot">
+              <img src="assets/library-books.png" data-view="Book Management" loading="lazy" width="434" height="542" alt="Book form with ISBN, title, type, price, page count and publisher ID fields">
+              <img hidden src="assets/library-author.png" data-view="Author Management" loading="lazy" width="434" height="492" alt="Author form with ID and name fields and controls for managing authors">
+              <img hidden src="assets/library-publisher.png" data-view="Publisher Management" loading="lazy" width="434" height="492" alt="Publisher form with ID, name, city and phone fields">
+              <img hidden src="assets/library-menu.png" data-view="Main Menu" loading="lazy" width="484" height="392" alt="E-Book System main menu with Book, Publisher and Author buttons">
+              <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+            <div class="slide-controls" hidden>
+              <button type="button" data-step="-1" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <div role="status" aria-atomic="true"><span class="slide-count"></span><span class="slide-name"></span></div>
+              <button type="button" data-step="1" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </article>
+        <article class="project kindo" aria-labelledby="kindo-title">
+          <div class="project-info">
+            <div class="micro"><span>04 / 04</span> Co-founder</div>
+            <h3 id="kindo-title">Kindo</h3>
+            <p>I co-founded Kindo with Mohamed. I help develop product ideas for school management software focused on kindergarten and early years education.</p>
+            <div class="actions">
+              <a class="pill" href="https://kindoar.vercel.app/" aria-label="Visit website for Kindo">Visit website <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <a class="preview" href="assets/kindo.webp" aria-label="Enlarge Kindo screenshots">
+            <img class="screen" src="assets/kindo.webp" loading="lazy" decoding="async" width="1360" height="800" alt="Kindo’s Arabic landing page for kindergarten management software">
+            <img class="portrait" src="assets/kindo-mobile.webp" loading="lazy" decoding="async" width="412" height="850" alt="Kindo on a narrow screen">
+            <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+          </a>
+        </article>
+      </section>
+      <section id="certificates" tabindex="-1">
+        <h2 class="label">Certificates</h2>
+        <div class="credentials">
+          <article>
+            <div class="credential-card">
+              <div class="credential-placeholder" aria-hidden="true"><span>FRONT-END</span><small>WEB DEVELOPMENT</small></div>
+              <div class="issuer">EraaSoft Academy</div>
+              <h3>Front-End Diploma</h3>
+              <p>Certificate image not published.</p>
+            </div>
+          </article>
+          <article>
+            <a href="assets/enactus.webp" aria-label="View Enactus MA Certificate of Achievement">
+              <img src="assets/enactus.webp" alt="" width="1152" height="864" loading="lazy">
+              <div class="issuer">Enactus MA</div>
+              <h3>Certificate of Achievement</h3>
+              <p>Orientation Camp participation</p>
+              <span class="quiet">View certificate <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+          </article>
+          <article>
+            <a href="assets/yanfaa.pdf" aria-label="Open Yanfaa marketing certificate PDF">
+              <img src="assets/yanfaa.png" alt="" width="970" height="686" loading="lazy">
+              <div class="issuer">Yanfaa (<span lang="ar" dir="rtl">ينفع</span>)</div>
+              <h3>Marketing Fundamentals for Beginners</h3>
+              <p>Certificate of Participation<br><time datetime="2026-12-14">December 14, 2026</time> · 1 hr 40 min</p>
+              <span class="quiet">View PDF <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></span>
+            </a>
+          </article>
+        </div>
+      </section>
+      <section id="contact" tabindex="-1">
+        <h2 class="label">Contact</h2>
+        <div>
+          <h3>Get in touch<span>.</span></h3>
+          <p>Have a project in mind or a question about my work?</p>
+          <address>
+            <a href="mailto:a.ibrahim6222@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>a.ibrahim6222@gmail.com <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="tel:+201043197015"><svg aria-hidden="true"><use href="#phone"/></svg>+20 104 319 7015 <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/ahmed-ibrahim222"><svg aria-hidden="true"><use href="#github"/></svg>ahmed-ibrahim222 <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </address>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>Ahmed Ibrahim</span><a href="#home">Back to top <svg><use href="#arrow"/></svg></a></footer>
+  <dialog aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <h2 id="viewer-title"></h2>
+      <button class="switch" type="button"></button>
+      <form method="dialog"><button aria-label="Close preview" autofocus><svg><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+    </div>
+    <div class="viewer-media"></div>
+  </dialog>
+</body>
+</html>
