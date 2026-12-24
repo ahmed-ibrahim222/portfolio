@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 900" width="1360" height="900" role="img" aria-label="Technology illustration. A Java Swing application uses JDBC to communicate with SQL Server.">
+  <defs>
+    <linearGradient id="sky" x2=".9" y2="1"><stop stop-color="#301c18"/><stop offset=".6" stop-color="#140f17"/><stop offset="1" stop-color="#281915"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#ff9d41" stop-opacity=".26"/><stop offset="1" stop-color="#ff6025" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge"><stop stop-color="#f68648"/><stop offset=".16" stop-color="#af4926"/><stop offset=".55" stop-color="#753724"/><stop offset="1" stop-color="#431e1b"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y2="1"><stop stop-color="#ffe299"/><stop offset=".55" stop-color="#f59d4a"/><stop offset="1" stop-color="#bd5a28"/></linearGradient>
+    <linearGradient id="metal"><stop stop-color="#d08c56"/><stop offset=".15" stop-color="#6b3826"/><stop offset=".55" stop-color="#351f21"/><stop offset=".94" stop-color="#7a3d22"/><stop offset="1" stop-color="#f89947"/></linearGradient>
+    <pattern id="grid" width="140" height="80" patternUnits="userSpaceOnUse"><path d="M0 0l140 80M140 0 0 80" stroke="#fab878" opacity=".085" fill="none"/></pattern>
+    <g id="book" stroke="#ffc475" stroke-width="2" stroke-linejoin="round">
+      <path d="M173 409l239-138 223 129v79L396 617 173 488q-38-36 0-79" fill="url(#edge)"/>
+      <path d="M404 558l223-129v39L404 597q-18-16 0-39" fill="#ffe2a4"/>
+      <path d="M407 575l220-127M406 586l221-127" fill="none" stroke="#bb7534"/>
+      <path d="M173 409l239-138 223 129-239 138Z" fill="url(#gold)"/>
+      <path d="M172 410l224 128q-39 36 0 79L173 488q-38-36 0-78" fill="url(#edge)"/>
+      <path d="M210 432q-31 30 0 77m22-65q-31 30 0 77m107-15q-31 30 0 77" stroke="#ffcd88" stroke-width="6" fill="none"/>
+    </g>
+    <g id="disk" stroke="#ffb364" stroke-width="2.5">
+      <path d="M889 386v72a154 64 0 0 0 308 0v-72" fill="url(#metal)"/>
+      <ellipse cx="1043" cy="386" rx="154" ry="64" fill="url(#gold)"/>
+      <circle cx="1130" cy="475" r="6" fill="#fff1c9"/><circle cx="1151" cy="468" r="6" fill="#fff1c9"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1360v900H0z"/>
+  <path fill="url(#grid)" d="M0 0h1360v900H0z"/>
+  <ellipse cx="407" cy="505" rx="489" ry="409" fill="url(#light)"/>
+  <ellipse cx="1043" cy="448" rx="387" ry="400" fill="url(#light)"/>
+  <g transform="translate(-38 5)">
+    <use href="#book" y="35"/><use href="#book" y="-67"/><use href="#book" y="-169"/>
+    <path d="M253 240l155-89 145 83-155 90Z" fill="none" stroke="#773523" stroke-width="4"/>
+    <path d="M349 234l-27 16 27 15m100-57 27 16-27 15m-58 43 20-89" fill="none" stroke="#6b2e1b" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <use href="#disk" y="78"/><use href="#disk" y="-24"/><use href="#disk" y="-126"/>
+  <ellipse cx="1043" cy="260" rx="125" ry="47" fill="none" stroke="#fcd593" stroke-width="4"/>
+  <path d="M633 431h213m-17-17 17 17-17 17M650 414l-17 17 17 17" stroke="#fbbb78" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g text-anchor="middle" fill="#ffdda9" font-family="Consolas, monospace" font-size="38" letter-spacing="1">
+    <text x="355" y="739">Java Swing</text><text x="740" y="390">JDBC</text><text x="1043" y="739">SQL Server</text>
+  </g>
+</svg>
